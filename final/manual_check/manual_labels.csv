@@ -1,0 +1,21 @@
+post_no,created_at,subreddit,text,our_label
+1,2020-01-28,r/economy,GM commits $3 billion to build electric and autonomous vehicles in Michigan,positive
+2,2020-02-14,r/stocks,Weed is a commodity now. Betting on a weed stock is the same as betting on a random farm owner in Iowa having the best corn crop. https://www.marketwatch.com/story/people-want-cheap-weed-and-aurora-cannabis-is-paying-the-price-2020-02-13 Prices cont,neutral
+3,2020-04-21,r/stocks,Boeing has spent over 50% of it's current market cap on share buy backs over the last 7 years. Over $40 Billion. Source: https://ycharts.com/companies/BA/stock_buyback,neutral
+4,2020-04-22,r/Economics,"1,000 foreign firms mull production in India, 300 actively pursue plan as 'Exit China' mantra grows",negative
+5,2020-05-21,r/stocks,Netflix to start cancelling inactive customers’ subscriptions https://techcrunch.com/2020/05/21/netflix-to-start-cancelling-inactive-accounts/ Netflix said Thursday it will ask customers who have not watched anything on the on-demand video streamin,neutral
+6,2020-06-29,r/Economics,Millennials never recovered fully since the Great Recession and now Covid-19 is bringing a painful economic reckoning. Half of US households own no stock.,negative
+7,2020-07-03,r/Economics,"How the American Worker Got Fleeced: Over the years, bosses have held down wages, cut benefits, and stomped on employees’ rights. Covid-19 may change that.",positive
+8,2020-07-21,r/stocks,"U.S. Imposes Sanctions on 11 Chinese Companies Over Human Rights The move, which affects suppliers to major international brands such as Apple, Ralph Lauren and Tommy Hilfiger, could force companies to sever some ties to China. The list of sanctio",negative
+9,2020-08-24,r/Economics,"Foxconn, other Asian firms consider Mexico factories as China risks grow",neutral
+10,2020-08-28,r/Economics,"With Second Stimulus Checks on Hold, Americans Spend Less at the Grocery Store",negative
+11,2020-09-17,r/Economics,U.S. consumer spending appears to slow in August,negative
+12,2020-09-20,r/stocks,"Leak reveals $2tn of possibly corrupt US financial activity https://www.google.com/amp/s/amp.theguardian.com/us-news/2020/sep/20/leak-reveals-2tn-of-possibly-corrupt-us-financial-activity Is this gonna screw up wall street the coming weeks? I mean, ",negative
+13,2020-10-12,r/Economics,Trump steel tariffs bring job losses to swing state Michigan,negative
+14,2020-10-20,r/stocks,"Microsoft to work with Elon Musk's SpaceX in cloud computing for space customers. >Microsoft Corp. is teaming up with Elon Musk's SpaceX as it takes on Amazon.com Inc. in cloud-computing for space customers, the Wall Street Journal reported. Microsof",positive
+15,2020-11-20,r/stocks,"Best advice I've ever received: ""Poor people are buying up toilet paper, rich people are buying up stocks"" Back in late Feb early March, I was panicking (like everyone else) after seeing the gains I've made in 2019 disappear. Not knowing wtf was goin",neutral
+16,2020-12-06,r/stocks,"AMD Hopes To Earn $22 Billion Revenue In 2025 For A Staggering 232% Growth Over 2019 > Chip designer Advanced Micro Devices, Inc (AMD) announced its decision to acquire programmable computing solutions designer Xilinx, Inc in October. > As part of i",positive
+17,2020-12-08,r/economy,"Schumer pressures Biden to bypass Congress to cancel $50,000 in student debt per borrower",neutral
+18,2020-12-18,r/Economics,Millennials Control Just 4.6 Percent of US Wealth,neutral
+19,2021-01-24,r/Economics,A third of all small business owners say they can't pay rent,negative
+20,2021-02-19,r/Economics,"Sorry, America: China is now Europe's biggest trading partner for goods",negative
